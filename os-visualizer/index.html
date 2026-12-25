@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OS Visualizer</title><link rel="stylesheet" href="style.css">
+<main>
+<header><strong>▥ &nbsp; OS Visualizer</strong><button id="theme">Light mode</button></header>
+<nav></nav><h1></h1>
+<div class="layout"><section>
+<label>Algorithm<select id="mode"></select></label>
+<div id="fields"></div><small id="hint"></small>
+<button id="example">Restore example</button>
+</section>
+<div><section>
+<header><b id="heading"></b><small id="count"></small></header>
+<div id="chart"></div>
+<div id="detail" aria-live="polite"></div>
+<input aria-label="Current step" type="range" id="slider" min="1">
+<footer><button id="play">▶ Play</button><button id="next">Step →</button><button id="reset">Reset</button>
+<select id="speed" aria-label="Speed"><option value="1600">0.5×</option><option selected value="800">1×</option><option value="400">2×</option></select></footer>
+</section><section id="results"></section></div></div>
+</main><script src="algorithms.js"></script><script src="script.js"></script></html>

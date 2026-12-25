@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body{--bg:#0c111b;--panel:#151d2b;--line:#303b50;--fg:#f1f5ff;--muted:#acb9ce;--mint:#69e3bc;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui;margin:0}
+body.light{--bg:#f2f5fb;--panel:white;--line:#cbd5e1;--fg:#132439;--muted:#465770;--mint:#16755e}
+main{max-width:1150px;margin:auto;padding:24px 4%}
+header,footer,nav,.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header{justify-content:space-between}
+strong{font-size:22px;color:var(--mint)}
+nav{margin-top:35px}
+button,select,input{font:inherit;font-size:14px;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:10px 13px;max-width:100%;cursor:pointer}
+button:hover,.active{border-color:var(--mint);color:var(--mint)}
+h1{font-size:clamp(28px,4vw,44px);letter-spacing:-1.6px;margin:20px 0}
+.layout{display:grid;grid-template-columns:310px minmax(0,1fr);gap:18px;align-items:start}
+section{background:var(--panel);border:1px solid var(--line);padding:22px;border-radius:18px;margin-bottom:18px}
+label,small{display:block;color:var(--muted);font-size:14px;margin-bottom:16px}
+header small{margin:0}
+input,label select{display:block;width:100%;margin-top:6px;color:var(--fg);cursor:text}
+select,label select{cursor:pointer}
+#slider{padding:0;accent-color:var(--mint);cursor:pointer;margin:22px 0}
+#play{background:#69e3bc;color:#092f27;font-weight:bold}
+#speed{margin-left:auto}
+#chart{display:flex;overflow:auto;padding:30px 2px;gap:4px;min-height:132px;align-items:center}
+.cell{background:var(--shade,#94bcff);color:#101e32;min-width:52px;text-align:center;border-radius:7px;padding:12px 6px;font-weight:bold}
+.cell span{display:block;font:12px monospace}
+.current{outline:2px solid var(--fg);outline-offset:-3px}
+.row{margin-top:15px;font-size:14px;display:grid;grid-template-columns:105px 1fr auto}
+i{height:9px;background:var(--mint);border-radius:8px}
+#detail{min-height:52px}
+@media(max-width:760px){.layout{display:block}section{padding:15px}button,select{padding:9px}nav{margin-top:18px}}
